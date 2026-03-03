@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Todo App</title>
+    <style>
+        body {
+            font-family: Arial;
+            margin: 40px;
+        }
+
+        .completed {
+            text-decoration: line-through;
+            color: gray;
+        }
+
+        .error {
+            color: red;
+        }
+
+        button {
+            margin-left: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Todo App</h2>
+
+    <!-- Form Section -->
+    <form id="todo-form">
+        <input type="text" id="todo-input" placeholder="Enter task">
+        <button type="submit">Add</button>
+        <p id="error-message" class="error"></p>
+    </form>
+
+    <!-- List Section -->
+    <ul id="todo-list"></ul>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
